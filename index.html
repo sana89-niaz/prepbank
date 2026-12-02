@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PrepBank – VU past papers, quizzes & practice tests</title>
+<meta name="description" content="Virtual University past quizzes, assignments, GDBs and papers organised by course code and turned into midterm and final practice tests.">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="logo">P</span><span id="brandName">PrepBank</span></a>
+  <nav class="topnav">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#bank" data-nav="bank">Bank</a>
+    <a href="#prepare" data-nav="prepare">Prepare</a>
+    <a href="#upload" data-nav="upload">Upload</a>
+    <a href="#premium" data-nav="more">Premium</a>
+    <a href="#admin" id="navAdmin" style="display:none">Admin</a>
+  </nav>
+  <span class="spacer"></span>
+  <span id="userChip"></span>
+</header>
+<div id="banner"></div>
+<main id="view"><div class="card center muted">Loading…</div></main>
+<footer>PrepBank is an independent, student-run project and is not affiliated with Virtual University of Pakistan. Content is contributed by students. <a href="#more">About</a></footer>
+<nav class="tabbar">
+  <a href="#home" data-nav="home"><span>🏠</span>Home</a>
+  <a href="#bank" data-nav="bank"><span>📚</span>Bank</a>
+  <a href="#prepare" data-nav="prepare"><span>📝</span>Prepare</a>
+  <a href="#upload" data-nav="upload"><span>⬆️</span>Upload</a>
+  <a href="#more" data-nav="more"><span>☰</span>More</a>
+</nav>
+<div id="modal"></div>
+<div id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="courses.js"></script>
+<script src="parser.js"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
